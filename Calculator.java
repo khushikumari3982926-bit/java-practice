@@ -19,6 +19,8 @@ public class Calculator {
             System.out.print("Enter second number: ");
             double num2 = scanner.nextDouble();
 
+            System.out.print("Java Git Practice");
+
             double result = 0;
             boolean validOperation = true;
 
